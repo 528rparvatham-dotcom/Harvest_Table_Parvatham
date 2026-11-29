@@ -1,9 +1,9 @@
 :root {
-  --bg-cream: #fdf8f2;
-  --bg-sand: #f3e5d3;
-  --ink-brown: #2b1810;
-  --autumn-rust: #9e3315;
-  --forest-sage: #2d4c39;
+  --paper-white: #faf6f0;
+  --ink-black: #18120e;
+  --cranberry: #7c1d18;
+  --marigold: #d9822b;
+  --warm-stone: #e8dfd3;
 }
 
 * {
