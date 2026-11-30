@@ -26,9 +26,9 @@ h1, h2, h3, .brand-logo {
 }
 
 .desktop-nav {
-  background-color: var(--forest-sage);
+  background-color: var(--ink-brown);
   border-bottom: 3px solid var(--autumn-rust);
-  box-shadow: 0 4px 12px rgba(43, 24, 16, 0.12);
+  box-shadow: 0 4px 14px rgba(43, 24, 16, 0.2);
 }
 
 .brand-logo {
@@ -38,21 +38,27 @@ h1, h2, h3, .brand-logo {
 }
 
 .brand-logo:hover {
-  color: var(--bg-sand);
+  color: #f4a261;
 }
 
-.nav-link-custom {
-  color: var(--bg-sand);
+.desktop-nav .nav-link-custom {
+  color: #f4a261;
   font-weight: 600;
   padding: 0.45rem 0.85rem;
   border-radius: 6px;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.nav-link-custom:hover {
-  background-color: rgba(253, 248, 242, 0.12);
+.desktop-nav .nav-link-custom:hover {
+  background-color: rgba(244, 162, 97, 0.14);
   color: var(--bg-cream);
   text-decoration: none;
+}
+
+.desktop-nav .btn-autumn-primary:hover {
+  background-color: #f4a261;
+  border-color: #f4a261;
+  color: var(--ink-brown);
 }
 
 a {
