@@ -113,7 +113,6 @@ a {
 
 .meta-box {
   background-color: var(--bg-sand);
- background-color: var(--bg-sand);
   padding: 1rem;
   border-radius: 10px;
   display: flex;
@@ -124,7 +123,6 @@ a {
 
 .meta-box.highlight-box {
   border: 2px solid var(--autumn-rust);
- border-color: var(--autumn-rust);
   transform: translateY(-2px);
 }
 
