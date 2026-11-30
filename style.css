@@ -1,75 +1,265 @@
-.timeline-list {
+root {
+  --bg-cream: #fdf8f2;       
+  --bg-sand: #f3e5d3;        
+  --ink-brown: #2b1810;      
+  --autumn-rust: #9e3315;    
+  --forest-sage: #2d4c39;   
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-cream);
+  color: var(--ink-brown);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .brand-logo {
+  font-family: 'Fraunces', serif;
+  color: var(--ink-brown);
+  font-weight: 800;
+}
+
+a {
+  color: var(--autumn-rust);
+  text-decoration: none;
+}
+
+.btn-autumn-primary {
+  display: inline-block;
+  background-color: var(--autumn-rust);
+  color: var(--bg-cream);
+  padding: 0.75rem 1.4rem;
+  border-radius: 8px;
+  font-weight: 700;
+  border: 2px solid var(--autumn-rust);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-autumn-primary:hover {
+  background-color: var(--ink-brown);
+  border-color: var(--ink-brown);
+  color: var(--bg-cream);
+  transform: translateY(-2px);
+}
+
+.btn-autumn-outline {
+  display: inline-block;
+  background-color: transparent;
+  color: var(--ink-brown);
+  padding: 0.75rem 1.4rem;
+  border-radius: 8px;
+  font-weight: 700;
+  border: 2px solid var(--ink-brown);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-autumn-outline:hover {
+  background-color: var(--ink-brown);
+  color: var(--bg-cream);
+}
+
+.desktop-nav {
+  background-color: var(--bg-cream);
+  border-bottom: 2px solid var(--bg-sand);
+}
+
+.brand-logo {
+  font-size: 1.65rem;
+  color: var(--autumn-rust);
+}
+
+.nav-link-custom {
+  color: var(--ink-brown);
+  font-weight: 600;
+}
+
+.nav-link-custom:hover {
+  color: var(--autumn-rust);
+  text-decoration: underline;
+}
+
+.hero-desktop {
+  padding: 3.5rem 0 4rem;
+}
+
+.hero-desktop h1 {
+  font-size: 3.25rem;
+  line-height: 1.12;
+  margin-bottom: 1rem;
+}
+
+.eyebrow-tag, .section-kicker {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--forest-sage);
+  margin-bottom: 0.5rem;
+}
+
+.hero-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.meta-box {
+  background-color: var(--bg-sand);
+ background-color: var(--bg-sand);
+  padding: 1rem;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid transparent;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.meta-box.highlight-box {
+  border: 2px solid var(--autumn-rust);
+ border-color: var(--autumn-rust);
+  transform: translateY(-2px);
+}
+
+.meta-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--autumn-rust);
+  letter-spacing: 0.06em;
+}
+
+.hero-image-frame img {
+  width: 100%;
+  border-radius: 16px;
+  border: 4px solid var(--bg-sand);
+  object-fit: cover;
+}
+
+.mobile-header {
+  background-color: var(--forest-sage);
+  color: var(--bg-cream);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.mobile-ticket-stub {
+  background-color: var(--bg-sand);
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2px solid var(--autumn-rust);
+}
+
+.stub-top {
+  padding: 1.25rem;
+}
+
+.stub-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--forest-sage);
+  letter-spacing: 0.06em;
+}
+
+.mobile-ticket-stub h1 {
+  font-size: 2rem;
+  margin: 0.2rem 0 0.75rem;
+}
+
+.stub-details p {
+  margin-bottom: 0.35rem;
+  font-size: 0.92rem;
+}
+
+.stub-image img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+}
+
+.btn-autumn-secondary {
+  display: inline-block;
+  background-color: var(--forest-sage);
+  color: var(--bg-cream);
+  padding: 0.75rem 1.4rem;
+  border-radius: 8px;
+  font-weight: 700;
+  border: 2px solid var(--forest-sage);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-autumn-secondary:hover {
+  background-color: var(--ink-brown);
+  border-color: var(--ink-brown);
+  color: var(--bg-cream);
+  transform: translateY(-2px);
+}
+
+.section-cream {
+  background-color: var(--bg-sand);
+}
+
+.story-image-frame img {
+  width: 100%;
+  border-radius: 16px;
+  border: 4px solid var(--bg-cream);
+  object-fit: cover;
+}
+
+.impact-card {
+  background-color: var(--bg-cream);
+  padding: 1.25rem;
+  border-radius: 10px;
+  text-align: center;
+  border: 2px solid var(--forest-sage);
+}
+
+.impact-price {
+  display: block;
+  font-family: 'Fraunces', serif;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--autumn-rust);
+}
+
+.impact-meals {
+  font-weight: 700;
+  color: var(--forest-sage);
+}
+
+/* Mobile Food Bank Card */
+.mobile-foodbank-card {
+  background-color: var(--bg-sand);
+  border-radius: 10px;
+  border-left: 4px solid var(--forest-sage);
+}
+
+.mobile-foodbank-card h2 {
+  font-size: 1.25rem;
+  color: var(--autumn-rust);
+}
+
+.impact-pills {
   list-style: none;
   padding: 0;
   margin: 0;
-}
-
-.timeline-list li {
   display: flex;
-  gap: 1rem;
-  margin-bottom: 1.25rem;
-  padding-bottom: 1.25rem;
-  border-bottom: 1px solid var(--bg-sand);
+  justify-content: space-between;
+  gap: 0.4rem;
 }
 
-.time-badge {
-  background-color: var(--forest-sage);
-  color: var(--bg-cream);
-  font-weight: 700;
-  padding: 0.35rem 0.65rem;
+.impact-pills li {
+  background-color: var(--bg-cream);
+  padding: 0.45rem 0.5rem;
   border-radius: 6px;
-  height: fit-content;
-  white-space: nowrap;
-}
-
-.menu-card {
-  background-color: var(--bg-sand);
-  padding: 1.5rem;
-  border-radius: 12px;
-  height: 100%;
-}
-
-.menu-card h3 {
-  font-size: 1.35rem;
-  color: var(--autumn-rust);
-  border-bottom: 2px solid var(--bg-cream);
-  padding-bottom: 0.5rem;
-}
-
-.menu-card ul {
-  padding-left: 1.2rem;
-  margin-bottom: 0;
-}
-
-.allergy-note {
-  background-color: var(--bg-sand);
-  padding: 0.75rem 1rem;
-  border-left: 4px solid var(--forest-sage);
-  border-radius: 4px;
-}
-
-.mobile-h2 {
-  font-size: 1.45rem;
-  margin-bottom: 0.5rem;
-  color: var(--autumn-rust);
-}
-
-.mobile-accordion {
-  background-color: var(--bg-sand);
-  border-radius: 10px;
-  margin-bottom: 0.75rem;
-  padding: 0.85rem 1rem;
-}
-
-.mobile-accordion summary {
-  font-weight: 700;
-  cursor: pointer;
-  color: var(--ink-brown);
-}
-
-.accordion-body {
-  margin-top: 0.75rem;
-  padding-top: 0.75rem;
-  border-top: 1px solid var(--bg-cream);
-  font-size: 0.92rem;
+  font-size: 0.82rem;
+  text-align: center;
+  flex: 1;
 }
