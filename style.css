@@ -232,7 +232,6 @@ a {
   color: var(--forest-sage);
 }
 
-/* Mobile Food Bank Card */
 .mobile-foodbank-card {
   background-color: var(--bg-sand);
   border-radius: 10px;
@@ -260,4 +259,57 @@ a {
   font-size: 0.82rem;
   text-align: center;
   flex: 1;
+}
+
+.menu-card {
+  background-color: var(--bg-cream);
+  border-radius: 14px;
+  padding: 1.5rem;
+  height: 100%;
+  border: 1px solid #e2d1bd;
+  border-top: 5px solid var(--forest-sage);
+  box-shadow: 0 4px 12px rgba(43, 24, 16, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(43, 24, 16, 0.1);
+}
+
+.menu-card h3 {
+  color: var(--forest-sage);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--bg-sand);
+}
+
+.menu-card ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+.menu-card li {
+  padding: 0.45rem 0;
+  border-bottom: 1px solid rgba(43, 24, 16, 0.08);
+}
+
+.menu-card li:last-child {
+  border-bottom: none;
+}
+
+.menu-card li::before {
+  content: "•";
+  color: var(--autumn-rust);
+  font-weight: bold;
+  margin-right: 0.6rem;
+}
+
+.allergy-note {
+  background-color: var(--bg-sand);
+  border-left: 4px solid var(--autumn-rust);
+  padding: 0.9rem 1rem;
+  border-radius: 6px;
 }
