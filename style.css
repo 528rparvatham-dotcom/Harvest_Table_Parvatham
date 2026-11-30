@@ -1,273 +1,75 @@
-:root {
-      --bg-cream: #f9f4ed;
-      --chestnut-dark: #2c1810;
-      --chestnut-mid: #4e3124;
-      --pumpkin-orange: #b84a14;
-      --pumpkin-hover: #963a0e;
-      --harvest-gold: #d9822b;
-      --border-warm: #e4d7c7;
-      --text-muted-warm: #634d42;
-    }
+.timeline-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
 
-    html {
-      scroll-behavior: smooth;
-    }
+.timeline-list li {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--bg-sand);
+}
 
-    body {
-      background-color: var(--bg-cream);
-      color: var(--chestnut-dark);
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      line-height: 1.6;
-    }
+.time-badge {
+  background-color: var(--forest-sage);
+  color: var(--bg-cream);
+  font-weight: 700;
+  padding: 0.35rem 0.65rem;
+  border-radius: 6px;
+  height: fit-content;
+  white-space: nowrap;
+}
 
-    /* Navbar */
-    .navbar-harvest {
-      background-color: var(--chestnut-dark);
-      border-bottom: 3px solid var(--harvest-gold);
-    }
+.menu-card {
+  background-color: var(--bg-sand);
+  padding: 1.5rem;
+  border-radius: 12px;
+  height: 100%;
+}
 
-    .navbar-harvest .navbar-brand {
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      color: #ffffff;
-    }
+.menu-card h3 {
+  font-size: 1.35rem;
+  color: var(--autumn-rust);
+  border-bottom: 2px solid var(--bg-cream);
+  padding-bottom: 0.5rem;
+}
 
-    .navbar-harvest .nav-link {
-      color: rgba(255, 255, 255, 0.88);
-      font-weight: 500;
-    }
+.menu-card ul {
+  padding-left: 1.2rem;
+  margin-bottom: 0;
+}
 
-    .navbar-harvest .nav-link:hover,
-    .navbar-harvest .nav-link:focus {
-      color: #f6b96b;
-    }
+.allergy-note {
+  background-color: var(--bg-sand);
+  padding: 0.75rem 1rem;
+  border-left: 4px solid var(--forest-sage);
+  border-radius: 4px;
+}
 
-    /* Strategic Orange Usage: Primary CTAs, Section Labels, Key Dates, Special Discounts */
-    .btn-pumpkin {
-      background-color: var(--pumpkin-orange);
-      border-color: var(--pumpkin-orange);
-      color: #ffffff;
-      font-weight: 600;
-    }
+.mobile-h2 {
+  font-size: 1.45rem;
+  margin-bottom: 0.5rem;
+  color: var(--autumn-rust);
+}
 
-    .btn-pumpkin:hover,
-    .btn-pumpkin:focus {
-      background-color: var(--pumpkin-hover);
-      border-color: var(--pumpkin-hover);
-      color: #ffffff;
-    }
+.mobile-accordion {
+  background-color: var(--bg-sand);
+  border-radius: 10px;
+  margin-bottom: 0.75rem;
+  padding: 0.85rem 1rem;
+}
 
-    .btn-outline-chestnut {
-      border: 2px solid var(--chestnut-dark);
-      color: var(--chestnut-dark);
-      font-weight: 600;
-      background-color: transparent;
-    }
+.mobile-accordion summary {
+  font-weight: 700;
+  cursor: pointer;
+  color: var(--ink-brown);
+}
 
-    .btn-outline-chestnut:hover {
-      background-color: var(--chestnut-dark);
-      color: #ffffff;
-    }
-
-    .section-label {
-      display: inline-block;
-      color: var(--pumpkin-orange);
-      font-size: 0.82rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.09em;
-      margin-bottom: 0.35rem;
-    }
-
-    .key-date-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background-color: rgba(184, 74, 20, 0.1);
-      border: 1px solid rgba(184, 74, 20, 0.3);
-      color: var(--pumpkin-orange);
-      font-weight: 700;
-      font-size: 0.95rem;
-      padding: 0.45rem 0.95rem;
-      border-radius: 50rem;
-    }
-
-    /* Starter Content Wrapper */
-    .content-wrapper {
-      background-color: #ffffff;
-      border: 1px solid var(--border-warm);
-    }
-
-    /* Hero Section */
-    .hero-wrapper {
-      background-color: #ffffff;
-      border: 1px solid var(--border-warm);
-    }
-
-    .hero-img {
-      width: 100%;
-      height: 360px;
-      object-fit: cover;
-    }
-
-    /* Accordion Customization */
-    .accordion-item {
-      border-color: var(--border-warm);
-    }
-
-    .accordion-button {
-      font-weight: 600;
-      color: var(--chestnut-dark);
-      background-color: #fffdfa;
-    }
-
-    .accordion-button:not(.collapsed) {
-      background-color: #f4ebe0;
-      color: var(--chestnut-dark);
-      box-shadow: inset 0 -1px 0 var(--border-warm);
-    }
-
-    .accordion-button:focus {
-      border-color: var(--harvest-gold);
-      box-shadow: 0 0 0 0.2rem rgba(217, 130, 43, 0.2);
-    }
-
-    .diet-tag {
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 0.15rem 0.45rem;
-      border-radius: 4px;
-      background-color: #f2ece4;
-      color: var(--chestnut-mid);
-      border: 1px solid var(--border-warm);
-      margin-left: 0.35rem;
-    }
-
-    /* Compact Food Carousel */
-    .food-carousel img {
-      height: 310px;
-      object-fit: cover;
-    }
-
-    .carousel-caption-custom {
-      background: rgba(44, 24, 16, 0.85);
-      border-radius: 6px;
-      padding: 0.5rem 0.85rem;
-      bottom: 0.85rem;
-      left: 1rem;
-      right: 1rem;
-    }
-
-    /* Dark Chestnut Mission Banner (Visual Variety) */
-    .mission-banner {
-      background-color: var(--chestnut-dark);
-      color: #ffffff;
-      border-top: 4px solid var(--harvest-gold);
-      border-bottom: 4px solid var(--harvest-gold);
-    }
-
-    .mission-banner p {
-      color: rgba(255, 255, 255, 0.88);
-    }
-
-    /* Schedule & Kids' Zone */
-    .schedule-row {
-      border-bottom: 1px solid var(--border-warm);
-      padding: 0.8rem 0;
-    }
-
-    .schedule-row:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .time-badge {
-      display: inline-block;
-      min-width: 82px;
-      font-weight: 700;
-      color: var(--chestnut-dark);
-      background-color: #f5ede2;
-      border: 1px solid var(--border-warm);
-      border-radius: 6px;
-      padding: 0.2rem 0.55rem;
-      text-align: center;
-      font-size: 0.88rem;
-    }
-
-    /* Ticket Cards */
-    .ticket-card {
-      background-color: #ffffff;
-      border: 1px solid var(--border-warm);
-      border-radius: 0.5rem;
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-    }
-
-    .ticket-card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 0.5rem 1rem rgba(44, 24, 16, 0.08);
-    }
-
-    .ticket-card-featured {
-      background-color: #fffaf3;
-      border: 2px solid var(--harvest-gold);
-      position: relative;
-    }
-
-    .ticket-price {
-      font-size: 2.5rem;
-      font-weight: 800;
-      line-height: 1.1;
-      color: var(--chestnut-dark);
-    }
-
-    .discount-banner {
-      background-color: #fff6ee;
-      border: 1.5px solid var(--pumpkin-orange);
-      border-radius: 0.5rem;
-    }
-
-    .discount-pill {
-      background-color: var(--pumpkin-orange);
-      color: #ffffff;
-      font-weight: 700;
-      font-size: 0.78rem;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      padding: 0.3rem 0.65rem;
-      border-radius: 4px;
-    }
-
-    /* Footer */
-    footer {
-      background-color: var(--chestnut-dark);
-      color: rgba(255, 255, 255, 0.82);
-    }
-
-    /* Mobile Optimization */
-    @media (max-width: 767.98px) {
-      .hero-img {
-        height: 220px;
-      }
-
-      .food-carousel img {
-        height: 230px;
-      }
-
-      .content-wrapper,
-      .hero-wrapper {
-        padding: 1.15rem !important;
-      }
-
-      .ticket-card,
-      .ticket-card-featured {
-        padding: 1.15rem !important;
-      }
-
-      .ticket-price {
-        font-size: 2.15rem;
-      }
-
-      .mobile-full-btn {
-        width: 100%;
-      }
-    }
+.accordion-body {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--bg-cream);
+  font-size: 0.92rem;
+}
