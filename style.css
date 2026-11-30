@@ -25,6 +25,69 @@ h1, h2, h3, .brand-logo {
   font-weight: 800;
 }
 
+.desktop-nav {
+  background-color: rgba(253, 248, 242, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 2px solid #e2cbb0;
+  box-shadow: 0 4px 14px rgba(43, 24, 16, 0.06);
+}
+
+.brand-logo {
+  font-size: 1.7rem;
+  color: var(--autumn-rust);
+  letter-spacing: -0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.brand-logo::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--forest-sage);
+  display: inline-block;
+}
+
+.nav-link-custom {
+  position: relative;
+  color: var(--ink-brown);
+  font-weight: 600;
+  padding: 0.35rem 0;
+  transition: color 0.2s ease;
+}
+
+.nav-link-custom::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--autumn-rust);
+  transition: width 0.25s ease;
+}
+
+.nav-link-custom:hover {
+  color: var(--autumn-rust);
+  text-decoration: none;
+}
+
+.nav-link-custom:hover::after {
+  width: 100%;
+}
+
+.mobile-header {
+  background-color: var(--forest-sage);
+  color: var(--bg-cream);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--autumn-rust);
+}
+
 a {
   color: var(--autumn-rust);
   text-decoration: none;
@@ -415,4 +478,73 @@ a {
   font-weight: 700;
   padding: 2px 6px;
   border-radius: 4px;
+}
+
+.site-footer {
+  background-color: var(--ink-brown);
+  color: var(--bg-sand);
+  border-top: 4px solid var(--autumn-rust);
+  font-size: 0.95rem;
+}
+
+.site-footer strong {
+  font-family: 'Fraunces', serif;
+  color: var(--bg-cream);
+  font-size: 1.05rem;
+}
+
+.site-footer a {
+  color: var(--bg-sand);
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.site-footer a:hover {
+  color: #f4a261;
+  text-decoration: underline;
+}
+
+.mobile-footer {
+  background-color: var(--ink-brown);
+  color: var(--bg-sand);
+  border-top: 4px solid var(--autumn-rust);
+  font-size: 0.9rem;
+}
+
+.mobile-footer strong {
+  font-family: 'Fraunces', serif;
+  color: var(--bg-cream);
+  font-size: 1.05rem;
+}
+
+.mobile-footer a {
+  color: var(--bg-sand);
+  font-weight: 600;
+}
+
+.mobile-sticky-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: var(--forest-sage);
+  border-top: 2px solid var(--autumn-rust);
+  padding: 0.65rem 0.5rem;
+  box-shadow: 0 -4px 12px rgba(43, 24, 16, 0.15);
+}
+
+.mobile-sticky-bar a {
+  color: var(--bg-cream);
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 0.35rem 1rem;
+  border-radius: 6px;
+}
+
+.mobile-sticky-bar a:first-child {
+  background-color: var(--autumn-rust);
 }
