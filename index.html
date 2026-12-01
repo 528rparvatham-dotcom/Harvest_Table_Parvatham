@@ -1,127 +1,130 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Marlboro Harvest Table</title>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harvest Table | Community Thanksgiving Dinner</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-
-    <!--Desktop version-->
-    <header class="desktop-nav d-none d-lg-block sticky-top">
-      <div class="container d-flex justify-content-between align-items-center py-3">
-        <a href="#top" class="brand-logo">Harvest Table</a>
-        <nav aria-label="Primary Navigation">
-          <ul class="nav gap-4 align-items-center">
-            <li><a href="#about-desktop" class="nav-link-custom">Mission</a></li>
-            <li><a href="#schedule-menu-desktop" class="nav-link-custom">Schedule &amp; Menu</a></li>
-            <li><a href="#tickets-desktop" class="nav-link-custom">Tickets &amp; Donate</a></li>
-            <li><a href="#location-desktop" class="nav-link-custom">Location</a></li>
-            <li><a href="#tickets-desktop" class="btn-autumn-primary">Get Tickets</a></li>
-          </ul>
-        </nav>
+  <!-- DESKTOP NAVIGATION -->
+  <nav class="desktop-nav sticky-top d-none d-lg-block">
+    <div class="container py-3 d-flex justify-content-between align-items-center">
+      <a href="#top" class="brand-logo">Harvest Table</a>
+      <div class="d-flex align-items-center gap-3">
+        <a href="#mission" class="nav-link-custom">Mission</a>
+        <a href="#schedule-menu" class="nav-link-custom">Schedule &amp; Menu</a>
+        <a href="#tickets" class="nav-link-custom">Tickets &amp; Donate</a>
+        <a href="#location" class="nav-link-custom">Location</a>
+        <a href="#tickets" class="btn-autumn-primary">Get Tickets</a>
       </div>
-    </header>
+    </div>
+  </nav>
 
-    <section id="top" class="hero-desktop d-none d-lg-block">
+  <!-- MOBILE TOP HEADER -->
+  <header class="mobile-header d-block d-lg-none text-center py-2">
+    MARLBORO NEIGHBORS HELPING NEIGHBORS
+  </header>
+
+  <main id="top">
+
+    <!-- DESKTOP HERO SECTION -->
+    <section class="hero-desktop d-none d-lg-block">
       <div class="container">
         <div class="row align-items-center g-5">
-          <div class="col-lg-7">
-            <p class="eyebrow-tag">Hosted by Marlboro Neighbors Helping Neighbors</p>
-            <h1>Harvest Table: A Community Thanksgiving Dinner</h1>
-            <p class="hero-lead">Gather with your neighbors for a warm holiday feast supporting local families. 100% of ticket sales and donations benefit the <strong>Harvest Hands Food Bank of Monmouth</strong>.</p>
-
+          <div class="col-lg-6">
+            <span class="eyebrow-tag">COMMUNITY THANKSGIVING DINNER</span>
+            <h1>Gather Around the Harvest Table</h1>
+            <p class="lead">
+              Join neighbors, friends, and local families for a warm homemade Thanksgiving feast. Every dollar from tickets and donations supports the Harvest Hands Food Bank of Monmouth.
+            </p>
+            <div class="d-flex gap-3 mt-4">
+              <a href="#tickets" class="btn-autumn-primary">Reserve Tickets</a>
+              <a href="#schedule-menu" class="btn-autumn-outline">View Menu &amp; Schedule</a>
+            </div>
             <div class="hero-meta-grid">
-              <div class="meta-box">
+              <div class="meta-box highlight-box">
                 <span class="meta-label">WHEN</span>
-                <strong>Saturday, November 28, 2026</strong>
-                <span>3:00–7:00 PM</span>
+                <strong>Sat, Nov 28, 2026</strong>
+                <span>3:00 – 7:00 PM</span>
               </div>
               <div class="meta-box">
                 <span class="meta-label">WHERE</span>
-                <strong>Marlboro Recreation Center</strong>
-                <span>1996 Recreation Way, Marlboro, NJ 07746</span>
+                <strong>Marlboro Rec Center</strong>
+                <span>1996 Recreation Way</span>
               </div>
-              <div class="meta-box highlight-box">
+              <div class="meta-box">
                 <span class="meta-label">TICKETS</span>
-                <strong>$15 Adults · $8 Kids (4–12)</strong>
-                <span>Under 4 FREE · Family 4-Pack $40</span>
+                <strong>$15 Adults · $8 Kids</strong>
+                <span>Under 4 Free · $40 4-Pack</span>
               </div>
-            </div>
-
-            <div class="mt-4 d-flex gap-3">
-              <a href="#tickets-desktop" class="btn-autumn-primary btn-lg">Reserve Your Seat (RSVP Nov 20)</a>
-              <a href="#schedule-menu-desktop" class="btn-autumn-outline btn-lg">View Full Menu</a>
             </div>
           </div>
-
-          <div class="col-lg-5">
+          <div class="col-lg-6">
             <div class="hero-image-frame">
-              <img src="images (40).jpeg" alt="Thanksgiving feast">
+              <img src="images (40).jpeg" alt="Community Thanksgiving dinner table filled with autumn dishes">
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!--Mobile version-->
-    <header class="mobile-header d-block d-lg-none text-center py-2">
-      <span>Marlboro Neighbors Helping Neighbors</span>
-    </header>
-
-    <section class="mobile-hero d-block d-lg-none px-3 pt-3 pb-4">
+    <!-- MOBILE HERO SECTION (TICKET STUB) -->
+    <section class="d-block d-lg-none px-3 pt-3 pb-2">
       <div class="mobile-ticket-stub">
         <div class="stub-top">
-          <span class="stub-tag">COMMUNITY THANKSGIVING DINNER</span>
+          <span class="stub-tag">COMMUNITY THANKSGIVING</span>
           <h1>Harvest Table</h1>
           <div class="stub-details">
-            <p><strong>Date:</strong> Saturday, November 28, 2026</p>
-            <p><strong>Time:</strong> 3:00 – 7:00 PM</p>
-            <p><strong>Where:</strong> Marlboro Recreation Center<br>1996 Recreation Way, Marlboro, NJ 07746</p>
+            <p><strong>Date &amp; Time:</strong> Sat, Nov 28, 2026 · 3:00–7:00 PM</p>
+            <p><strong>Place:</strong> Marlboro Recreation Center, 1996 Recreation Way, Marlboro, NJ 07746</p>
+            <p><strong>Admission:</strong> $15 Adults · $8 Kids (4–12) · Under 4 Free</p>
           </div>
-          <a href="#tickets-mobile" class="btn-autumn-primary w-100 text-center d-block mt-3">Get Tickets ($15 Adults · Kids $8)</a>
+          <a href="#m-tickets" class="btn-autumn-primary w-100 text-center mt-2">Get Tickets</a>
         </div>
         <div class="stub-image">
-          <img src="images (40).jpeg" alt="Thanksgiving feast">
+          <img src="images (40).jpeg" alt="Community Thanksgiving dinner feast">
         </div>
       </div>
     </section>
 
-    <!-- Mission (Desktop) -->
-    <section id="about-desktop" class="section-cream d-none d-lg-block py-5">
-      <div class="container py-4">
+    <!-- DESKTOP MISSION & FOOD BANK SECTION -->
+    <section id="mission" class="section-cream py-5 d-none d-lg-block">
+      <div class="container">
         <div class="row align-items-center g-5">
           <div class="col-lg-5">
             <div class="story-image-frame">
-              <img src="images (41).jpeg" alt="Volunteers packing boxes">
+              <img src="images (41).jpeg" alt="Local volunteers packing Thanksgiving food boxes">
             </div>
           </div>
           <div class="col-lg-7">
-            <span class="section-kicker">100% FOR OUR COMMUNITY</span>
-            <h2>Every Seat Fills a Pantry</h2>
-            <p class="fs-5">100% of tickets and donations go directly to the <strong>Harvest Hands Food Bank of Monmouth</strong> to provide holiday meals and groceries to Monmouth County families.</p>
+            <span class="section-kicker">100% CHARITY EVENT</span>
+            <h2>Supporting Harvest Hands Food Bank of Monmouth</h2>
+            <p>
+              Hosted by <strong>Marlboro Neighbors Helping Neighbors</strong>, Harvest Table brings our town together over a shared meal while stocking shelves for local families across Monmouth County. Every single dollar raised from ticket sales and donations goes directly to the <strong>Harvest Hands Food Bank of Monmouth</strong>.
+            </p>
             <div class="row g-3 mt-3">
               <div class="col-md-4">
                 <div class="impact-card">
                   <span class="impact-price">$10</span>
-                  <span class="impact-meals">= 20 meals</span>
+                  <span class="impact-meals">Provides 20 Meals</span>
                 </div>
               </div>
               <div class="col-md-4">
                 <div class="impact-card">
                   <span class="impact-price">$25</span>
-                  <span class="impact-meals">= 50 meals</span>
+                  <span class="impact-meals">Provides 50 Meals</span>
                 </div>
               </div>
               <div class="col-md-4">
                 <div class="impact-card">
                   <span class="impact-price">$50</span>
-                  <span class="impact-meals">= 100 meals</span>
+                  <span class="impact-meals">Provides 100 Meals</span>
                 </div>
               </div>
             </div>
@@ -130,318 +133,294 @@
       </div>
     </section>
 
-    <!-- Mission (Mobile) -->
-    <section id="about-mobile" class="d-block d-lg-none px-3 pb-3">
-      <div class="mobile-foodbank-card p-3">
-        <h2>Harvest Hands Food Bank of Monmouth</h2>
-        <p class="small mb-2">100% of tickets and donations go to the Harvest Hands Food Bank of Monmouth:</p>
-        <ul class="impact-pills">
-          <li><strong>$10</strong> = 20 meals</li>
-          <li><strong>$25</strong> = 50 meals</li>
-          <li><strong>$50</strong> = 100 meals</li>
-        </ul>
-        <a href="#tickets-mobile" class="btn-autumn-secondary w-100 text-center d-block mt-3">Donate Meals</a>
-      </div>
-    </section>
-
-    <!-- Schedule & Menu (Desktop) -->
-    <section id="schedule-menu-desktop" class="d-none d-lg-block py-5">
-      <div class="container py-4">
-        <div class="row g-5">
-          <div class="col-lg-4">
-            <span class="section-kicker">EVENING TIMELINE</span>
-            <h2>Schedule &amp; Activities</h2>
-            <ul class="timeline-list mt-4">
-              <li>
-                <span class="time-badge">3:00 PM</span>
-                <div>
-                  <strong>Doors Open &amp; Kid Zone</strong>
-                  <p>Kids' craft corner · Pumpkin decorating · Thankful Wall</p>
-                </div>
-              </li>
-              <li>
-                <span class="time-badge">4:30 PM</span>
-                <div>
-                  <strong>Dinner is Served</strong>
-                  <p>Full Thanksgiving buffet opens for all guests</p>
-                </div>
-              </li>
-              <li>
-                <span class="time-badge">6:00 PM</span>
-                <div>
-                  <strong>Pie Contest + Desserts</strong>
-                  <p>Community pie judging &amp; sweet treats</p>
-                </div>
-              </li>
-              <li>
-                <span class="time-badge">6:45 PM</span>
-                <div>
-                  <strong>Food Bank Thank-You + Raffle</strong>
-                  <p>Closing remarks and prize drawings</p>
-                </div>
-              </li>
-            </ul>
-          </div>
-
-          <div class="col-lg-8">
-            <span class="section-kicker">TRADITIONAL FEAST</span>
-            <h2>Thanksgiving Menu</h2>
-
-            <div class="food-gallery-grid my-4">
-              <figure class="food-photo-card">
-                <img src="images (42).jpeg" alt="Roast turkey">
-                <figcaption>Roast Turkey &amp; Honey Ham</figcaption>
-              </figure>
-              <div class="food-photo-stack">
-                <figure class="food-photo-card">
-                  <img src="images (43).jpeg" alt="Thanksgiving sides">
-                  <figcaption>Classic Sides</figcaption>
-                </figure>
-                <figure class="food-photo-card">
-                  <img src="images (44).jpeg" alt="Thanksgiving pies">
-                  <figcaption>Traditional Pies</figcaption>
-                </figure>
-              </div>
-            </div>
-
-            <div class="feast-menu-sheet">
-              <div class="row g-4">
-                <div class="col-md-7">
-                  <div class="menu-category">
-                    <h3>Mains</h3>
-                    <ul class="editorial-list">
-                      <li><strong>Roast turkey</strong></li>
-                      <li><strong>Honey-glazed ham</strong></li>
-                      <li><strong>Stuffed acorn squash</strong> <span class="veg-badge">Vegetarian</span></li>
-                    </ul>
-                  </div>
-
-                  <div class="menu-category mt-4">
-                    <h3>Sides</h3>
-                    <div class="sides-two-col">
-                      <span>Mashed potatoes</span>
-                      <span>Stuffing</span>
-                      <span>Mac &amp; cheese</span>
-                      <span>Green beans</span>
-                      <span>Cranberry sauce</span>
-                      <span>Cornbread</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="col-md-5 menu-divider-left">
-                  <div class="menu-category">
-                    <h3>Dessert</h3>
-                    <ul class="editorial-list">
-                      <li><strong>Pumpkin pie</strong></li>
-                      <li><strong>Apple pie</strong></li>
-                    </ul>
-                  </div>
-
-                  <div class="menu-category mt-4">
-                    <h3>Drinks</h3>
-                    <ul class="editorial-list">
-                      <li><strong>Warm apple cider</strong></li>
-                      <li><strong>Water</strong></li>
-                      <li><strong>Coffee</strong></li>
-                    </ul>
-                  </div>
-
-                  <p class="allergy-note mt-4 mb-0"><strong>Allergies:</strong> Let our staff know when you arrive.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Schedule & Menu (Mobile) -->
+    <!-- MOBILE MISSION & FOOD BANK SECTION -->
     <section class="d-block d-lg-none px-3 py-2">
-      <h2 class="mobile-h2">Schedule &amp; Menu</h2>
-
-      <details class="mobile-accordion" open>
-        <summary>Event Schedule &amp; Kids' Activities (4 Times)</summary>
-        <div class="accordion-body">
-          <p><strong>3:00 PM:</strong> Doors open · Kids' craft corner · Pumpkin decorating · Thankful Wall</p>
-          <p><strong>4:30 PM:</strong> Dinner is served</p>
-          <p><strong>6:00 PM:</strong> Pie contest + desserts</p>
-          <p class="mb-0"><strong>6:45 PM:</strong> Food bank thank-you + raffle</p>
-        </div>
-      </details>
-
-      <details class="mobile-accordion">
-        <summary>Full Thanksgiving Menu</summary>
-        <div class="accordion-body">
-          <div class="mobile-food-scroll mb-3">
-            <div class="m-food-thumb">
-              <img src="images (42).jpeg" alt="Roast turkey">
-              <span>Mains</span>
-            </div>
-            <div class="m-food-thumb">
-              <img src="images (43).jpeg" alt="Thanksgiving sides">
-              <span>Sides</span>
-            </div>
-            <div class="m-food-thumb">
-              <img src="images (44).jpeg" alt="Thanksgiving pies">
-              <span>Dessert</span>
-            </div>
-          </div>
-          <p><strong>Mains:</strong> Roast turkey · Honey-glazed ham · Stuffed acorn squash (vegetarian)</p>
-          <p><strong>Sides:</strong> Mashed potatoes · Stuffing · Mac &amp; cheese · Green beans · Cranberry sauce · Cornbread</p>
-          <p><strong>Dessert:</strong> Pumpkin pie · Apple pie</p>
-          <p><strong>Drinks:</strong> Warm apple cider · Water · Coffee</p>
-          <p class="mb-0"><em>Allergies: Let our staff know when you arrive.</em></p>
-        </div>
-      </details>
+      <div class="mobile-foodbank-card p-3">
+        <h2>100% Benefits Harvest Hands Food Bank of Monmouth</h2>
+        <p class="small mb-2">
+          Hosted by Marlboro Neighbors Helping Neighbors. Every dollar from tickets and donations feeds local Monmouth families:
+        </p>
+        <ul class="impact-pills">
+          <li><strong>$10</strong><br>20 meals</li>
+          <li><strong>$25</strong><br>50 meals</li>
+          <li><strong>$50</strong><br>100 meals</li>
+        </ul>
+      </div>
     </section>
 
-    <!-- Tickets & Donations (Desktop) -->
-    <section id="tickets-desktop" class="section-cream d-none d-lg-block py-5">
-      <div class="container py-4">
-        <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4 pb-3 border-bottom-ink">
-          <div>
-            <h2>Tickets &amp; RSVP</h2>
-            <p class="mb-0">Please <strong>RSVP by Friday, November 20</strong> so we can prepare enough food for everyone.</p>
+    <!-- DESKTOP SCHEDULE & MENU SECTION -->
+    <section id="schedule-menu" class="py-5 d-none d-lg-block">
+      <div class="container">
+        <div class="text-center mb-4">
+          <span class="section-kicker">EVENING PLAN &amp; FEAST</span>
+          <h2>Schedule &amp; Menu</h2>
+        </div>
+
+        <div class="row g-3 mb-4">
+          <div class="col-md-4">
+            <div class="food-photo-card">
+              <img src="images (42).jpeg" alt="Roast turkey and honey-glazed ham">
+              <p class="photo-caption">Roast Turkey &amp; Honey Ham</p>
+            </div>
           </div>
-          <div class="food-drive-note">
-            <strong>Canned Food Deal:</strong> Bring 3 canned goods and get <strong>$2 off each ticket</strong>
+          <div class="col-md-4">
+            <div class="food-photo-card">
+              <img src="images (43).jpeg" alt="Classic Thanksgiving sides">
+              <p class="photo-caption">Classic Homemade Sides</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="food-photo-card">
+              <img src="images (44).jpeg" alt="Pumpkin and apple pies">
+              <p class="photo-caption">Pumpkin &amp; Apple Pies</p>
+            </div>
           </div>
         </div>
 
         <div class="row g-4">
+          <div class="col-lg-5">
+            <div class="simple-panel h-100">
+              <h3>Evening Schedule</h3>
+              <ul class="schedule-simple-list">
+                <li>
+                  <span class="time-badge">3:00 PM</span>
+                  <strong>Doors Open &amp; Kid Zone</strong>
+                  <p>Fall crafts, face painting, and warm apple cider station.</p>
+                </li>
+                <li>
+                  <span class="time-badge">4:30 PM</span>
+                  <strong>Dinner Service Starts</strong>
+                  <p>Buffet lines open for families and community guests.</p>
+                </li>
+                <li>
+                  <span class="time-badge">6:00 PM</span>
+                  <strong>Community Pie Contest</strong>
+                  <p>Local bakers compete for best homemade autumn pie.</p>
+                </li>
+                <li>
+                  <span class="time-badge">6:45 PM</span>
+                  <strong>Raffle &amp; Closing</strong>
+                  <p>Prize winners announced before evening wrap-up.</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="simple-panel h-100">
+              <h3>Thanksgiving Menu</h3>
+
+              <h4 class="menu-subhead">Main Dishes</h4>
+              <ul class="menu-simple-list">
+                <li>Herb-Roasted Turkey &amp; Gravy</li>
+                <li>Honey-Glazed Spiral Ham</li>
+                <li>Stuffed Acorn Squash <span class="veg-badge">Vegetarian</span></li>
+              </ul>
+
+              <h4 class="menu-subhead">Sides</h4>
+              <ul class="menu-simple-list">
+                <li>Garlic Mashed Potatoes</li>
+                <li>Classic Herb Stuffing</li>
+                <li>Green Bean Casserole <span class="veg-badge">Vegetarian</span></li>
+                <li>Cranberry Orange Relish <span class="veg-badge">Vegetarian</span></li>
+                <li>Warm Dinner Rolls &amp; Butter</li>
+              </ul>
+
+              <h4 class="menu-subhead">Desserts &amp; Drinks</h4>
+              <ul class="menu-simple-list">
+                <li>Pumpkin Pie &amp; Warm Apple Crisp</li>
+                <li>Hot Spiced Apple Cider, Coffee &amp; Water</li>
+              </ul>
+
+              <p class="allergy-note mt-3 mb-0">
+                <strong>Allergy Note:</strong> Vegetarian dishes are clearly labeled. Please ask our volunteer servers at the buffet for gluten-free or nut-free options.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOBILE SCHEDULE & MENU SECTION (ACCORDIONS) -->
+    <section class="d-block d-lg-none px-3 py-2">
+      <div class="mobile-food-scroll mb-3">
+        <div class="m-food-thumb">
+          <img src="images (42).jpeg" alt="Roast turkey and ham">
+          <span>Turkey &amp; Ham</span>
+        </div>
+        <div class="m-food-thumb">
+          <img src="images (43).jpeg" alt="Thanksgiving sides">
+          <span>Classic Sides</span>
+        </div>
+        <div class="m-food-thumb">
+          <img src="images (44).jpeg" alt="Pumpkin and apple pies">
+          <span>Autumn Pies</span>
+        </div>
+      </div>
+
+      <details class="mobile-accordion mb-2" open>
+        <summary>Evening Schedule &amp; Kid Zone</summary>
+        <ul class="m-detail-list">
+          <li><strong>3:00 PM:</strong> Doors Open &amp; Kid Zone (fall crafts, face painting, cider)</li>
+          <li><strong>4:30 PM:</strong> Dinner Service Starts</li>
+          <li><strong>6:00 PM:</strong> Community Pie Contest</li>
+          <li><strong>6:45 PM:</strong> Raffle &amp; Closing</li>
+        </ul>
+      </details>
+
+      <details class="mobile-accordion">
+        <summary>Full Thanksgiving Menu</summary>
+        <div class="p-3">
+          <p class="mb-1"><strong>Mains:</strong> Herb-Roasted Turkey &amp; Gravy, Honey-Glazed Spiral Ham, Stuffed Acorn Squash (Vegetarian)</p>
+          <p class="mb-1"><strong>Sides:</strong> Garlic Mashed Potatoes, Classic Herb Stuffing, Green Bean Casserole (Vegetarian), Cranberry Orange Relish (Vegetarian), Warm Dinner Rolls &amp; Butter</p>
+          <p class="mb-2"><strong>Desserts &amp; Drinks:</strong> Pumpkin Pie &amp; Warm Apple Crisp; Hot Spiced Apple Cider, Coffee &amp; Water</p>
+          <p class="allergy-note mb-0"><strong>Allergy Note:</strong> Vegetarian items are labeled; ask buffet servers for gluten-free or nut-free options.</p>
+        </div>
+      </details>
+    </section>
+
+    <!-- DESKTOP TICKETS & DONATIONS -->
+    <section id="tickets" class="section-cream py-5 d-none d-lg-block">
+      <div class="container">
+        <div class="text-center mb-4">
+          <span class="section-kicker">JOIN US AT THE TABLE</span>
+          <h2>Tickets &amp; Donations</h2>
+          <p class="mb-0">Please RSVP by <strong>Friday, November 20</strong> so we can prepare enough food for everyone.</p>
+        </div>
+
+        <div class="row g-3 mb-4">
           <div class="col-md-3">
             <div class="ticket-card">
-              <h3>Adults</h3>
-              <p class="price-tag">$15</p>
-              <p class="small">Full dinner &amp; evening activities</p>
-              <a href="#" class="btn-autumn-primary w-100 mt-auto">Buy Ticket</a>
+              <span class="ticket-tier">Adults</span>
+              <strong class="ticket-price">$15</strong>
+              <p>Ages 13 and up</p>
             </div>
           </div>
           <div class="col-md-3">
             <div class="ticket-card">
-              <h3>Kids 4–12</h3>
-              <p class="price-tag">$8</p>
-              <p class="small">Dinner &amp; Kids' Craft Corner</p>
-              <a href="#" class="btn-autumn-primary w-100 mt-auto">Buy Ticket</a>
+              <span class="ticket-tier">Kids</span>
+              <strong class="ticket-price">$8</strong>
+              <p>Ages 4 to 12</p>
             </div>
           </div>
           <div class="col-md-3">
             <div class="ticket-card">
-              <h3>Under 4</h3>
-              <p class="price-tag">FREE</p>
-              <p class="small">Include in your family RSVP</p>
-              <a href="#" class="btn-autumn-outline w-100 mt-auto">Reserve Spot</a>
+              <span class="ticket-tier">Young Children</span>
+              <strong class="ticket-price">FREE</strong>
+              <p>Under age 4</p>
             </div>
           </div>
           <div class="col-md-3">
             <div class="ticket-card featured-ticket">
-              <h3>Family 4-Pack</h3>
-              <p class="price-tag">$40</p>
-              <p class="small">Admission for 4 family members</p>
-              <a href="#" class="btn-autumn-primary w-100 mt-auto">Buy 4-Pack</a>
+              <span class="ticket-tier">Family 4-Pack</span>
+              <strong class="ticket-price">$40</strong>
+              <p>2 Adults + 2 Kids</p>
             </div>
           </div>
         </div>
 
-        <div class="donate-box mt-5 p-4">
-          <div class="row align-items-center g-3">
-            <div class="col-lg-6">
-              <h3 class="mb-1">Donate Meals Directly</h3>
-              <p class="mb-0">100% of proceeds support <strong>Harvest Hands Food Bank of Monmouth</strong> ($10 = 20 meals · $25 = 50 meals · $50 = 100 meals).</p>
-            </div>
-            <div class="col-lg-6 d-flex justify-content-lg-end gap-2 flex-wrap">
-              <a href="#" class="btn-autumn-secondary">Donate $10 (20 Meals)</a>
-              <a href="#" class="btn-autumn-secondary">Donate $25 (50 Meals)</a>
-              <a href="#" class="btn-autumn-secondary">Donate $50 (100 Meals)</a>
-            </div>
-          </div>
+        <div class="deal-banner mb-4">
+          <strong>Canned Food Deal:</strong> Bring 3 canned goods to the door and get <strong>$2 off each ticket</strong>!
+        </div>
+
+        <div class="d-flex justify-content-center gap-3">
+          <a href="#" class="btn-autumn-primary">Buy Tickets</a>
+          <a href="#" class="btn-autumn-secondary">Donate to Food Bank</a>
         </div>
       </div>
     </section>
 
-    <!-- Tickets & Donations (Mobile) -->
-    <section id="tickets-mobile" class="d-block d-lg-none px-3 py-3">
-      <h2 class="mobile-h2">Tickets &amp; RSVP</h2>
-      <p class="small mb-2"><strong>RSVP by Friday, November 20.</strong> Bring 3 canned goods and get <strong>$2 off each ticket</strong>.</p>
-
-      <div class="mobile-price-list">
-        <div class="m-price-row">
-          <span><strong>Adults</strong></span>
-          <span>$15 <a href="#" class="btn-mini">Buy</a></span>
-        </div>
-        <div class="m-price-row">
-          <span><strong>Kids 4–12</strong></span>
-          <span>$8 <a href="#" class="btn-mini">Buy</a></span>
-        </div>
-        <div class="m-price-row">
-          <span><strong>Under 4</strong></span>
-          <span>FREE <a href="#" class="btn-mini">RSVP</a></span>
-        </div>
-        <div class="m-price-row">
-          <span><strong>Family 4-Pack</strong></span>
-          <span>$40 <a href="#" class="btn-mini">Buy</a></span>
+    <!-- MOBILE TICKETS & DONATIONS  -->
+    <section id="m-tickets" class="d-block d-lg-none px-3 py-2">
+      <div class="simple-panel p-3">
+        <h3>Tickets &amp; Donations</h3>
+        <ul class="m-price-list">
+          <li><span>Adults (13+)</span><strong>$15</strong></li>
+          <li><span>Kids (4–12)</span><strong>$8</strong></li>
+          <li><span>Under Age 4</span><strong>FREE</strong></li>
+          <li><span>Family 4-Pack</span><strong>$40</strong></li>
+        </ul>
+        <p class="allergy-note my-2">
+          <strong>Canned Food Deal:</strong> Bring 3 canned goods for <strong>$2 off each ticket</strong>. RSVP by <strong>Friday, November 20</strong>.
+        </p>
+        <div class="d-flex gap-2 mt-3">
+          <a href="#" class="btn-autumn-primary flex-fill text-center">Buy Tickets</a>
+          <a href="#" class="btn-autumn-secondary flex-fill text-center">Donate</a>
         </div>
       </div>
     </section>
 
-    <!-- Location (Desktop) -->
-    <section id="location-desktop" class="d-none d-lg-block py-5">
-      <div class="container py-4">
+    <!-- DESKTOP LOCATION -->
+    <section id="location" class="py-5 d-none d-lg-block">
+      <div class="container">
         <div class="row align-items-center g-4">
-          <div class="col-lg-7">
-            <h2>Location &amp; Parking</h2>
-            <p class="fs-5 mb-1"><strong>Marlboro Recreation Center</strong></p>
-            <p class="fs-5 mb-3">1996 Recreation Way, Marlboro, NJ 07746</p>
-            <p class="mb-4"><strong>Parking:</strong> Free parking. Accessible entrance.</p>
-            <a href="https://www.google.com/maps/search/?api=1&query=Marlboro+Recreation+Center+1996+Recreation+Way+Marlboro+NJ+07746" target="_blank" rel="noopener noreferrer" class="btn-autumn-primary">Open in Google Maps</a>
+          <div class="col-lg-6">
+            <span class="section-kicker">DIRECTIONS &amp; PARKING</span>
+            <h2>Event Location</h2>
+            <p class="mb-2"><strong>Marlboro Recreation Center</strong></p>
+            <p class="mb-3">1996 Recreation Way, Marlboro, NJ 07746</p>
+            <p>
+              <strong>Parking &amp; Access:</strong> Free on-site parking is available in the main Recreation Center lot directly in front of the building, with accessible drop-off and ramp access at the main entrance.
+            </p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Marlboro+Recreation+Center+1996+Recreation+Way+Marlboro+NJ+07746" target="_blank" rel="noopener noreferrer" class="btn-autumn-primary mt-2">
+              Open in Google Maps
+            </a>
           </div>
-          <div class="col-lg-5">
-            <div class="map-visual-card p-4">
-              <p class="mb-2"><strong>Arriving at the Rec Center</strong></p>
-              <p class="mb-0">Enter from Wyncrest Road onto Recreation Way. Follow the Harvest Table signs straight to the main accessible entrance and free parking lot.</p>
+          <div class="col-lg-6">
+            <div class="location-box">
+              <h3>Getting Here</h3>
+              <p class="mb-2">Located off Wyncrest Road inside the Marlboro Recreation Complex.</p>
+              <p class="mb-0">Doors open at <strong>3:00 PM</strong> on Saturday, November 28, 2026.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Location (Mobile) -->
-    <section id="location-mobile" class="d-block d-lg-none px-3 py-2">
-      <h2 class="mobile-h2">Location &amp; Parking</h2>
-      <div class="mobile-loc-card p-3">
+    <!-- MOBILE LOCATION -->
+    <section id="m-location" class="d-block d-lg-none px-3 pt-2 pb-5">
+      <div class="simple-panel p-3">
+        <h3>Location &amp; Parking</h3>
         <p class="mb-1"><strong>Marlboro Recreation Center</strong></p>
         <p class="mb-2">1996 Recreation Way, Marlboro, NJ 07746</p>
-        <p class="small mb-3"><strong>Parking:</strong> Free parking. Accessible entrance.</p>
-        <a href="https://www.google.com/maps/search/?api=1&query=Marlboro+Recreation+Center+1996+Recreation+Way+Marlboro+NJ+07746" target="_blank" rel="noopener noreferrer" class="btn-autumn-primary w-100 text-center d-block">Open Google Maps</a>
+        <p class="small mb-3">Free parking in the main front lot with accessible entrance access.</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Marlboro+Recreation+Center+1996+Recreation+Way+Marlboro+NJ+07746" target="_blank" rel="noopener noreferrer" class="btn-autumn-outline w-100 text-center">
+          Open in Google Maps
+        </a>
       </div>
     </section>
 
-    <!-- Footer (Desktop) -->
-    <footer class="site-footer d-none d-lg-block py-4">
-      <div class="container d-flex justify-content-between align-items-center">
-        <div>
-          <strong>Marlboro Neighbors Helping Neighbors</strong> · Harvest Table
-        </div>
-        <div>
-          <a href="mailto:harvesttable@example.org">harvesttable@example.org</a> · 
-          <a href="tel:7325550148">(732) 555-0148</a>
-        </div>
+  </main>
+
+  <!-- DESKTOP FOOTER -->
+  <footer class="site-footer py-4 d-none d-lg-block">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div>
+        <strong>Marlboro Neighbors Helping Neighbors</strong>
+        <p class="mb-0 small">100% of proceeds benefit Harvest Hands Food Bank of Monmouth</p>
       </div>
-    </footer>
+      <div class="d-flex gap-4">
+        <a href="mailto:harvesttable@example.org">harvesttable@example.org</a>
+        <a href="tel:7325550148">(732) 555-0148</a>
+      </div>
+    </div>
+  </footer>
 
-    <!-- Footer (Mobile) -->
-    <footer class="mobile-footer d-block d-lg-none px-3 pt-3 pb-5 mb-4 text-center">
-      <p class="mb-1"><strong>Marlboro Neighbors Helping Neighbors</strong></p>
-      <p class="mb-1"><a href="mailto:harvesttable@example.org">harvesttable@example.org</a></p>
-      <p class="mb-0"><a href="tel:7325550148">(732) 555-0148</a></p>
-    </footer>
+  <!-- MOBILE FOOTER  -->
+  <footer class="mobile-footer py-4 px-3 d-block d-lg-none mb-5">
+    <strong>Marlboro Neighbors Helping Neighbors</strong>
+    <p class="small mb-2">Benefiting Harvest Hands Food Bank of Monmouth</p>
+    <div class="d-flex flex-column gap-1">
+      <a href="mailto:harvesttable@example.org">harvesttable@example.org</a>
+      <a href="tel:7325550148">(732) 555-0148</a>
+    </div>
+  </footer>
 
-    <nav class="mobile-sticky-bar d-block d-lg-none" aria-label="Mobile Quick Actions">
-      <a href="#tickets-mobile">Tickets</a>
-      <a href="https://www.google.com/maps/search/?api=1&query=Marlboro+Recreation+Center+1996+Recreation+Way+Marlboro+NJ+07746" target="_blank" rel="noopener noreferrer">Directions</a>
-      <a href="tel:7325550148">Call</a>
-    </nav>
+  <nav class="mobile-sticky-bar d-flex d-lg-none">
+    <a href="#m-tickets">Tickets</a>
+    <a href="#m-location">Directions</a>
+    <a href="tel:7325550148">Call</a>
+  </nav>
 
-  </body>
+</body>
 </html>
