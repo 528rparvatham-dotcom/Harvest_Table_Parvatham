@@ -16,47 +16,61 @@ body {
   margin: 0;
   background-color: var(--bg-cream);
   color: var(--ink-brown);
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Work Sans', sans-serif;
   line-height: 1.6;
   overflow-x: hidden;
 }
 
 h1, h2, h3, .brand-logo {
-  font-family: 'Fraunces', serif;
+  font-family: 'Merriweather', serif;
   color: var(--ink-brown);
-  font-weight: 800;
+  font-weight: 900;
 }
 
 a {
   color: var(--autumn-rust);
   text-decoration: none;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+main a:not(.btn-autumn-primary):not(.btn-autumn-outline):not(.btn-autumn-secondary):hover {
+  background-color: var(--amber-accent);
+  color: var(--ink-brown);
+  border-bottom-color: var(--ink-brown);
 }
 
 .desktop-nav {
   background-color: var(--ink-brown);
-  border-bottom: 3px solid var(--autumn-rust);
+  border-bottom: 4px solid var(--autumn-rust);
 }
 
 .brand-logo {
-  font-size: 1.7rem;
+  font-size: 1.6rem;
   color: var(--bg-cream);
+  border-bottom: none;
+  transition: color 0.2s ease, letter-spacing 0.2s ease;
 }
 
 .brand-logo:hover {
   color: var(--amber-accent);
+  letter-spacing: 0.02em;
 }
 
 .desktop-nav .nav-link-custom {
   color: var(--amber-accent);
-  font-weight: 600;
-  padding: 0.45rem 0.85rem;
+  font-weight: 700;
+  padding: 0.45rem 0.75rem;
   border-radius: 0;
-  transition: background-color 0.2s ease, color 0.2s ease;
+  border-bottom: 3px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
 .desktop-nav .nav-link-custom:hover {
-  background-color: var(--autumn-rust);
   color: var(--bg-cream);
+  border-bottom-color: var(--amber-accent);
+  transform: translateY(-2px);
   text-decoration: none;
 }
 
@@ -74,7 +88,7 @@ a {
   border-radius: 0;
   font-weight: 700;
   border: 2px solid var(--autumn-rust);
-  transition: background-color 0.2s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .btn-autumn-primary:hover {
@@ -107,7 +121,7 @@ a {
   border-radius: 0;
   font-weight: 700;
   border: 2px solid var(--forest-sage);
-  transition: background-color 0.2s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .btn-autumn-secondary:hover {
@@ -121,8 +135,8 @@ a {
 }
 
 .hero-desktop h1 {
-  font-size: 3.25rem;
-  line-height: 1.12;
+  font-size: 3rem;
+  line-height: 1.15;
   margin-bottom: 1rem;
 }
 
@@ -166,7 +180,8 @@ a {
 .hero-image-frame img {
   width: 100%;
   border-radius: 0;
-  border: 3px solid var(--border-tan);
+  border: 6px solid var(--ink-brown);
+  outline: 3px solid var(--autumn-rust);
   object-fit: cover;
 }
 
@@ -181,7 +196,7 @@ a {
   background-color: var(--bg-sand);
   border-radius: 0;
   overflow: hidden;
-  border: 2px solid var(--autumn-rust);
+  border: 3px solid var(--autumn-rust);
 }
 
 .stub-top {
@@ -196,7 +211,7 @@ a {
 }
 
 .mobile-ticket-stub h1 {
-  font-size: 2rem;
+  font-size: 1.85rem;
   margin: 0.2rem 0 0.75rem;
 }
 
@@ -208,6 +223,7 @@ a {
 .stub-image img {
   width: 100%;
   height: 150px;
+  border-top: 5px solid var(--ink-brown);
   object-fit: cover;
   display: block;
 }
@@ -219,7 +235,7 @@ a {
 .story-image-frame img {
   width: 100%;
   border-radius: 0;
-  border: 3px solid var(--border-tan);
+  border: 6px solid var(--ink-brown);
   object-fit: cover;
 }
 
@@ -233,9 +249,9 @@ a {
 
 .impact-price {
   display: block;
-  font-family: 'Fraunces', serif;
-  font-size: 2rem;
-  font-weight: 800;
+  font-family: 'Merriweather', serif;
+  font-size: 1.9rem;
+  font-weight: 900;
   color: var(--autumn-rust);
 }
 
@@ -247,11 +263,11 @@ a {
 .mobile-foodbank-card {
   background-color: var(--bg-sand);
   border-radius: 0;
-  border-left: 4px solid var(--forest-sage);
+  border-left: 5px solid var(--forest-sage);
 }
 
 .mobile-foodbank-card h2 {
-  font-size: 1.25rem;
+  font-size: 1.2rem;
   color: var(--autumn-rust);
 }
 
@@ -334,8 +350,8 @@ a {
 
 .timeline-list li strong {
   display: block;
-  font-family: 'Fraunces', serif;
-  font-size: 1.1rem;
+  font-family: 'Merriweather', serif;
+  font-size: 1.05rem;
   color: var(--ink-brown);
   margin-bottom: 0.2rem;
 }
@@ -355,7 +371,7 @@ a {
   background-color: var(--bg-sand);
   padding: 0.85rem;
   border-radius: 0;
-  border: 2px solid var(--border-tan);
+  border: 3px solid var(--border-tan);
 }
 
 .food-photo-stack {
@@ -371,7 +387,7 @@ a {
   margin: 0;
   border-radius: 0;
   overflow: hidden;
-  border: 2px solid var(--ink-brown);
+  border: 5px solid var(--ink-brown);
   height: 100%;
   min-height: 0;
 }
@@ -403,7 +419,7 @@ a {
 }
 
 .menu-category h3 {
-  font-size: 1.25rem;
+  font-size: 1.15rem;
   color: var(--autumn-rust);
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -473,7 +489,7 @@ a {
   height: 85px;
   border-radius: 0;
   overflow: hidden;
-  border: 2px solid var(--ink-brown);
+  border: 4px solid var(--ink-brown);
 }
 
 .m-food-thumb img {
@@ -503,19 +519,23 @@ a {
 }
 
 .site-footer strong {
-  font-family: 'Fraunces', serif;
+  font-family: 'Merriweather', serif;
   color: var(--bg-cream);
   font-size: 1.05rem;
 }
 
-.site-footer a {
-  color: var(--bg-sand);
+.site-footer a, .mobile-footer a {
+  color: var(--amber-accent);
   font-weight: 600;
+  padding-left: 0;
+  border-left: 3px solid transparent;
+  transition: color 0.2s ease, padding-left 0.2s ease, border-color 0.2s ease;
 }
 
-.site-footer a:hover {
-  color: var(--amber-accent);
-  text-decoration: underline;
+.site-footer a:hover, .mobile-footer a:hover {
+  color: var(--bg-cream);
+  padding-left: 0.45rem;
+  border-left-color: var(--autumn-rust);
 }
 
 .mobile-footer {
@@ -526,14 +546,9 @@ a {
 }
 
 .mobile-footer strong {
-  font-family: 'Fraunces', serif;
+  font-family: 'Merriweather', serif;
   color: var(--bg-cream);
   font-size: 1.05rem;
-}
-
-.mobile-footer a {
-  color: var(--bg-sand);
-  font-weight: 600;
 }
 
 .mobile-sticky-bar {
@@ -546,7 +561,7 @@ a {
   justify-content: space-around;
   align-items: center;
   background-color: var(--forest-sage);
-  border-top: 2px solid var(--autumn-rust);
+  border-top: 3px solid var(--autumn-rust);
   padding: 0.65rem 0.5rem;
 }
 
@@ -556,6 +571,13 @@ a {
   font-size: 0.9rem;
   padding: 0.35rem 1rem;
   border-radius: 0;
+  border: 2px solid transparent;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.mobile-sticky-bar a:hover {
+  background-color: var(--ink-brown);
+  border-color: var(--amber-accent);
 }
 
 .mobile-sticky-bar a:first-child {
